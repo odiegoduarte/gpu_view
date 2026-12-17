@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3646"/>
+      <stop offset="1" stop-color="#141922"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#263244"/>
+      <stop offset="1" stop-color="#1a2330"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fundo -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bg)" stroke="#3b485b" stroke-width="6"/>
+
+  <!-- trilha do medidor -->
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#2c3645" stroke-width="26"/>
+
+  <!-- arcos coloridos (paleta da dashboard) -->
+  <g transform="rotate(-90 256 256)" fill="none" stroke-width="26" stroke-linecap="round">
+    <circle cx="256" cy="256" r="148" stroke="#3daee9" stroke-dasharray="300 929.911" stroke-dashoffset="0"/>
+    <circle cx="256" cy="256" r="148" stroke="#9b59b6" stroke-dasharray="240 929.911" stroke-dashoffset="-344"/>
+    <circle cx="256" cy="256" r="148" stroke="#f67400" stroke-dasharray="160 929.911" stroke-dashoffset="-628"/>
+    <circle cx="256" cy="256" r="148" stroke="#fdbc4b" stroke-dasharray="46 929.911" stroke-dashoffset="-832"/>
+  </g>
+
+  <!-- pinos do chip -->
+  <g fill="#7f95b3">
+    <rect x="211" y="152" width="12" height="34" rx="5"/>
+    <rect x="250" y="152" width="12" height="34" rx="5"/>
+    <rect x="289" y="152" width="12" height="34" rx="5"/>
+    <rect x="211" y="326" width="12" height="34" rx="5"/>
+    <rect x="250" y="326" width="12" height="34" rx="5"/>
+    <rect x="289" y="326" width="12" height="34" rx="5"/>
+    <rect x="152" y="211" width="34" height="12" rx="5"/>
+    <rect x="152" y="250" width="34" height="12" rx="5"/>
+    <rect x="152" y="289" width="34" height="12" rx="5"/>
+    <rect x="326" y="211" width="34" height="12" rx="5"/>
+    <rect x="326" y="250" width="34" height="12" rx="5"/>
+    <rect x="326" y="289" width="34" height="12" rx="5"/>
+  </g>
+
+  <!-- chip central -->
+  <rect x="180" y="180" width="152" height="152" rx="34" fill="url(#chip)" stroke="#3daee9" stroke-width="6"/>
+
+  <!-- texto -->
+  <text x="256" y="278" text-anchor="middle"
+        font-family="DejaVu Sans, Cantarell, Noto Sans, sans-serif"
+        font-size="54" font-weight="700" letter-spacing="1"
+        fill="#e9f0f8">GPU</text>
+</svg>
