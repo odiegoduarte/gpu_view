@@ -7,6 +7,11 @@ Página personalizada para o **System Monitor** do KDE Plasma com uma dashboard 
 
 Testado no Fedora 45 KDE, Plasma 6.8.4, RTX 5060 Ti.
 
+## Download
+
+- [KDE Store](https://store.kde.org/p/2384566/)
+- [OpenDesktop](https://www.opendesktop.org/p/2384566/)
+
 ## Recursos
 
 - Medidores de uso da GPU, VRAM, temperatura e potência
